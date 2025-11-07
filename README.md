@@ -106,24 +106,17 @@ The following hyperparameters were explored using the grid search functionality 
     - The dataset should be organized into two subdirectories: `Damaged` and `healthy`.
     - Ensure you have the `roi_annotation.csv` file in the `dataset/` directory, which should contain at least 'filename' and 'class' columns.
 
-3.  **Generate Cryptographic Keys (Optional):**
-    If you need to regenerate the Paillier keys for the Trusted Authority, run the `keygen.py` script. This will create `pubkey.pkl` and `privkey.pkl` in a `keys/` directory. The current implementation generates keys on the fly within the Trusted Authority, so this step is not strictly necessary for running the simulation.
-
-    ```bash
-    python keygen.py
-    ```
-
-4.  **Configure the Grid Search:**
+3.  **Configure the Grid Search:**
     Modify the `cfg/grid_search_config.json` file to define the hyperparameter space you want to explore. You can change learning rates, the number of epochs, the number of clients, and other parameters listed above.
 
-5.  **Start the Federated Learning Grid Search:**
+4.  **Start the Federated Learning Grid Search:**
     Execute the main grid search script. This will start the server, the trusted authority, and the clients for each parameter combination, running multiple experiments in parallel.
 
     ```bash
     python federated_grid_search.py
     ```
 
-6.  **Monitor and View Results:**
+5.  **Monitor and View Results:**
     - The progress of the experiments will be printed to the console.
     - Detailed logs for each component are saved in the `logs_run_*/` directories.
     - Final results and performance metrics for each completed run are aggregated in `csv/training_parameters.csv`.
