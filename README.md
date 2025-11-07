@@ -3,7 +3,7 @@
 **Authors:** Stefano Cirillo, Mattia Mori, Giuseppe Polese, Nicola Pio Santorsa, Giandomenico Solimando
 
 **Architecture Image:**
-[HELM-ROAD Architecture](architecture.png)
+![HELM-ROAD Architecture](architecture.png)
 
 ---
 
