@@ -1,0 +1,21 @@
+{
+  "ip_address": "127.0.0.1",
+  "port": 5001,
+  "csv_output_path": "csv",
+  "splitting_dir" : "dataset/Clients_1",
+  "model_output_path": "federated_model_weights",
+  "early_stop_patience" : 10,
+  "weighted_aggregation": true,
+  "encryption_mode": ["direct_encrypted_update", "no_encryption"],
+  "device": ["cuda" ],
+  "model_name": ["ResNet18"],
+  "global_epoch": [5, 10, 20, 30, 50],
+  "local_epoch": [1, 2, 3, 5, 10],
+  "num_clients": [4, 8, 10],
+  "models_percentage": [0.5, 1],
+  "learning_rate": [0.1, 0.01, 0.001],
+  "batch_size": [16],
+  "fedprox_mu": [0.05],
+  "num_custom_layers": [2, 4, 6, 8],
+  "aggregation_algorithm": ["FedLC","FedProx", "FedAvg"]
+}
