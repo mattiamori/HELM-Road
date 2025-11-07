@@ -131,10 +131,11 @@ The following hyperparameters were explored using the grid search functionality 
 ## Data Usage Agreement/ How to cite
 
 By using this dataset, you agree to cite the following article:
-
+```
 @inproceedings{cirillo2025secure,
 title={Secure Federated Road Sign Damage Classification Using Partial Homomorphic Encryption},
 author={Cirillo, S. and Mori, M. and Polese, G. and Santorsa, N. P. and Solimando, G.},
 booktitle={TBD},
-  year={2025}
+  year={2025} 
 }
+```
